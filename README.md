@@ -1,31 +1,28 @@
-# react-ecommerce-whatsapp
-A modern React.js & Tailwind CSS e-commerce store featuring real-time cart management, state persistence via LocalStorage, and a serverless checkout system integrated with WhatsApp API
-# 🛒 Modern React E-Commerce Store with WhatsApp Checkout
+# 🚀 FlyRank AI Tool Runner
 
-A fully responsive, high-performance e-commerce frontend application built using **React.js**, **Tailwind CSS**, and **Vite**. This project features production-grade global state management, dynamic cart operations, local persistence, and a serverless checkout flow via WhatsApp.
+A modern, production-ready frontend application built as part of the FlyRank Frontend AI Engineering track. This application features interactive AI-driven tools, global state persistence, robust input validation, and optimized performance across all devices.
 
-🔗 **Live Demo:** [darling-malabi-9f204f.netlify.app](https://darling-malabi-9f204f.netlify.app/)
+## 🔗 Live Production URL
+* **Live Demo:** [https://flyrank-fe-tool-runner.vercel.app](https://flyrank-fe-tool-runner.vercel.app)
 
 ---
 
 ## 🚀 Key Engineering Highlights & Features
 
-* 🌐 **Global State Management:** Implemented **React Context API** to manage global cart state efficiently, completely eliminating prop-drilling across the product catalog and cart components.
-* ⚡ **Dynamic Cart Logic:** Leveraged advanced JavaScript array methods (`.map()`, `.filter()`, `.reduce()`) to power real-time updates for product increments, decrements, subtotal calculations, and item tracking.
-* 📲 **Interactive Checkout Modal (Popup):** Developed a dynamic conditional rendering flow (`isOpen && (...)`) that opens a styled delivery form directly on the page without unnecessary routing.
-* 📨 **Instant WhatsApp Checkout Pipeline:** Integrated a serverless communication layer using WhatsApp’s Click-to-Chat API. The application loops through cart items, structures a clean digital receipt, handles URL encoding (`%0A` for multi-line formatting), and hands off the data natively.
-* 💾 **Persistent Session Data:** Solved the common React state reset issue on page refresh (**F5**) by synchronizing state with browser **LocalStorage** via synchronization hooks.
-* 📦 **SPA Production Deployment:** Bundled using Vite for optimized speeds and deployed on **Netlify**, incorporating specific custom headers (`_redirects`) to circumvent single-page application (SPA) routing 404 errors.
+* 🌐 **Global State & Session Management:** Implemented React Context API and hooks (`useState`, `useEffect`, `useContext`) to manage application state smoothly with browser persistence.
+* 🛡️ **Production Hygiene & Security:** Integrated strict input character caps and validation layers to protect API endpoints against abuse and prevent credit draining.
+* ⚡ **Optimized Performance:** Configured proper serverless route parameters (`maxDuration`) for streaming handlers to prevent timeouts during long AI responses.
+* 📱 **Cross-Browser Compatibility:** Thoroughly tested and optimized for Chrome, Firefox, Safari, and Mobile Safari using responsive Tailwind CSS layouts.
+* 🛠️ **SPA Production Deployment:** Deployed on Vercel with clean routing, asset optimization, and environment variable security.
 
 ---
 
 ## 🛠️ Tech Stack & Architecture
 
-* **Frontend Library:** React.js (Functional Components, Hooks)
-* **Styling Engine:** Tailwind CSS (Utility-first, fully responsive grid & flexbox structures)
-* **Build Tool / Bundler:** Vite (Ultra-fast Hot Module Replacement)
-* **State Control:** React Context API (`useContext`, `useState`, `useEffect`)
-* **Data Fetching:** REST API integration for dynamic product feeds
+* **Frontend Library:** React.js / Next.js (Functional Components, Custom Hooks)
+* **Styling Engine:** Tailwind CSS (Utility-first, responsive layouts)
+* **Build Tool:** Vite / Next.js Bundler
+* **Deployment & Hosting:** Vercel (Production environment, serverless functions)
 
 ---
 
@@ -33,7 +30,7 @@ A fully responsive, high-performance e-commerce frontend application built using
 
 Follow these simple steps to spin up the project locally on your machine:
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
+### 1. Clone the repository
+```bash
+git clone [https://github.com/your-username/flyrank-fe-tool-runner.git](https://github.com/your-username/flyrank-fe-tool-runner.git)
+cd flyrank-fe-tool-runner
