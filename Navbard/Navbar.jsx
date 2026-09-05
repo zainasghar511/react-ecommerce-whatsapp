@@ -1,4 +1,4 @@
-import React, { useContext } from 'react' // Bas yeh ek line kaafi hai
+import React, { useContext } from 'react' 
 import { Link, NavLink } from 'react-router'
 import { CartContext } from '../CartContext'
 
@@ -14,6 +14,7 @@ const Navbar = () => {
         </h1>
       </Link>
       
+<button>About</button>
 
       <div className='flex items-center gap-6 sm:gap-10 font-semibold text-sm sm:text-base md:text-lg'>
         
